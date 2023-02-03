@@ -6,3 +6,5 @@
 **/.idea
 **/*.iml
 **/*.ipr
+config.bat
+node_modules

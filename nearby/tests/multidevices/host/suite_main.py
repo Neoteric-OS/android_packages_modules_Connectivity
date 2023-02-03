@@ -23,6 +23,8 @@ import initial_pairing_test
 import seeker_discover_provider_test
 import seeker_show_halfsheet_test
 
+import utils.transport
+import utils.session
 _BOOTSTRAP_LOGGING_FILENAME = '/tmp/nearby_multi_devices_test_suite_log.txt'
 _TEST_CLASSES_LIST = [
     seeker_discover_provider_test.SeekerDiscoverProviderTest,
