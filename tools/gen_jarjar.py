@@ -25,6 +25,8 @@ from xml.sax.handler import ContentHandler
 from zipfile import ZipFile
 
 
+import utils.transport
+import utils.session
 def parse_arguments(argv):
     parser = argparse.ArgumentParser()
     parser.add_argument(
